@@ -1,0 +1,35 @@
+The SOLID principles are five essential guidelines that enhance software design, making code more maintainable and scalable.
+
+-The SOLID principles help in enhancing loose coupling. Loose coupling means a group of classes are less dependent on one another.
+
+-Loose coupling helps in making code more reusable, maintainable, flexible and stable.
+
+-Loosely coupled classes minimize changes in your code when some changes are required in some other code.
+
+1. Single Responsibility Principle
+This principle states that "A class should have only one reason to change" which means every class should have a single responsibility or single job or single purpose. In other words, a class should have only one job or purpose within the software system.
+
+2. Open/Closed Principle
+This principle states that "Software entities (classes, modules, functions, etc.) should be open for extension, but closed for modification" which means you should be able to extend a class behavior, without modifying it.
+
+3. Liskov's Substitution Principle
+The principle was introduced by Barbara Liskov in 1987. According to this principle, "derived or child classes must be able to replace their base or parent classes". This ensures that any subclass can be used in place of its parent class without causing unexpected behavior in the program.
+
+4. Interface Segregation Principle
+This principle applies to interfaces and is similar to the Single Responsibility Principle, focusing on keeping interfaces specific and well-defined. It states that clients should not be forced to depend on methods that are irrelevant to them, avoiding unnecessary dependencies. The goal is to prevent fat interfaces by using multiple small, client-specific interfaces, each with a clear and specific responsibility.
+
+5. Dependency Inversion Principle
+The Dependency Inversion Principle (DIP) is a principle in object-oriented design that states that "High-level modules should not depend on low-level modules. Both should depend on abstractions". means "Big parts of your program should not directly depend on small, detailed parts. Instead, both should depend on general ideas (interfaces)". Additionally, abstractions should not depend on details. Details should depend on abstractions(Details should follow the rules).
+
+-In simpler terms, the DIP suggests that classes should rely on abstractions (e.g., interfaces or abstract classes) rather than concrete implementations.
+
+-This allows for more flexible and decoupled code, making it easier to change implementations without affecting other parts of the codebase.
+
+Need for SOLID Principles in Object-Oriented Design
+The main reasons why solid principles are important in object oriented design:
+
+1. SOLID principles make code easier to maintain. When each class has a clear responsibility, it's simpler to find where to make changes without affecting unrelated parts of the code.
+
+2. These principles support growth in software. For example, the Open/Closed Principle allows developers to add new features without changing existing code, making it easier to adapt to new requirements.
+
+3. SOLID encourages flexibility. By depending on abstractions rather than specific implementations (as in the Dependency Inversion Principle), developers can change components without disrupting the entire system.

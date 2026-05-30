@@ -1,0 +1,8 @@
+Liskov's Substitution Principle
+The principle was introduced by Barbara Liskov in 1987. According to this principle, "derived or child classes must be able to replace their base or parent classes". This ensures that any subclass can be used in place of its parent class without causing unexpected behavior in the program.
+
+Example: One of the classic examples of this principle is a rectangle having four sides. A rectangle's height can be any value and width can be any value. A square is a rectangle with equal width and height. So we can say that we can extend the properties of the rectangle class into square class.
+
+-Replacing the Rectangle with a Square forces constraints (equal sides), which changes the expected behavior of the parent class.
+
+-This violates LSP because a derived class should not alter or break the behavior expected from the base class.
